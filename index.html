@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Landing Page</title>
+    <link rel="stylesheet" href="Netflix_landing_page.css">
+    <link rel="icon" type="image/png" href="netflix_icon.jpg">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            NETFLIX
+        </div>
+
+        <div class="nav-actions">
+            <select class="language" id="language-select">
+    <option value="en">English</option>
+    <option value="fr">French</option>
+</select>
+
+            <a href="Login_Netflix.html" class="sign-in">Sign In</a>
+        </div>
+    </header>
+
+<main>
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Unlimited movies, TV shows, and more</h1>
+
+            <p>Watch anywhere. Cancel anytime.</p>
+
+            <p>Ready to watch? Enter your email to create or restart your membership.</p>
+
+            <form class="email-form">
+                <input 
+                type="email"
+                 placeholder="Email address"
+                 required>
+                <button type="submit">Get Started</button>
+            </form>
+
+        </div>
+
+    </section>
+
+<section class="trending">
+
+    <h2>Trending Now</h2>
+    <div class="trending-wrapper">
+        <button class="slider-button left-button" id="prev-button">
+    &#10094;
+</button>
+    <div class="trending-container">
+
+        <div class="movie-card">
+            <span class="rank">1</span>
+            <img src="movie1.jpg" alt="Movie poster">
+        </div>
+
+        <div class="movie-card">
+            <span class="rank">2</span>
+            <img src="movie2.jpg" alt="Movie poster">
+        </div>
+
+        <div class="movie-card">
+            <span class="rank">3</span>
+            <img src="movie3.jpg" alt="Movie poster">
+        </div>
+
+        <div class="movie-card">
+            <span class="rank">4</span>
+            <img src="movie4.jpg" alt="Movie poster">
+        </div>
+
+        <div class="movie-card">
+            <span class="rank">5</span>
+            <img src="movie5.jpg" alt="Movie poster">
+        </div>
+
+        <div class="movie-card">
+            <span class="rank">6</span>
+            <img src="movie6.jpg" alt="Movie Poster">
+        </div>
+
+        <div class="movie-card">
+            <span class="rank">7</span>
+            <img src="movie7.jpg" alt="Movie Poster">
+        </div>
+
+         <div class="movie-card">
+            <span class="rank">8</span>
+            <img src="movie1.jpg" alt="Movie poster">
+        </div>
+
+         <div class="movie-card">
+            <span class="rank">9</span>
+            <img src="movie2.jpg" alt="Movie poster">
+        </div>
+
+        <div class="movie-card">
+            <span class="rank">10</span>
+            <img src="movie3.jpg" alt="Movie poster">
+        </div>
+    </div>
+     <button class="slider-button" id="next-button">
+            &#10095;
+        </button>
+    </div>
+</section>
+
+<section class="reasons">
+    <h2>More Reasons to Join</h2>
+
+    <div class="reasons-container">
+
+        <div class="reason-card">
+            <h3>Enjoy on your TV</h3>
+            <p>
+                Watch on Smart TVs, PlayStation, Xbox,
+                Chromecast, Apple TV, Blu-ray players and more.
+            </p>
+        </div>
+
+        <div class="reason-card">
+            <h3>Download your shows to watch offline</h3>
+            <p>
+                Save your favourites easily and always
+                have something to watch.
+            </p>
+        </div>
+
+        <div class="reason-card">
+            <h3>Watch everywhere</h3>
+            <p>
+                Stream unlimited movies and TV shows on
+                your phone, tablet, laptop and TV.
+            </p>
+        </div>
+
+        <div class="reason-card">
+            <h3>Create profiles for kids</h3>
+            <p>
+                Send kids on adventures with their
+                favourite characters in a space made
+                just for them.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="faq" id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-container">
+
+        <details class="faq-item">
+            <summary>What is Netflix?</summary>
+            <p>
+                Netflix is a streaming service that offers
+                a wide variety of movies, TV shows and
+                documentaries.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>How much does Netflix cost?</summary>
+            <p>
+                Netflix offers different membership plans
+                depending on your location and preferences.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Where can I watch?</summary>
+            <p>
+                You can watch Netflix on your smartphone,
+                tablet, laptop, Smart TV and other supported
+                devices.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>How do I cancel?</summary>
+            <p>
+                You can cancel your membership at any time.
+            </p>
+        </details>
+
+    </div>
+</section>
+<section class="bottom-signup">
+    <p>Ready to watch? Enter your email to create or restart your membership.</p>
+
+    <div class="email-form">
+        <input type="email" placeholder="Email address">
+        <button>Get Started</button>
+    </div>
+</section>
+</main>
+
+<footer class="footer">
+
+    <p class="footer-question">
+        Questions? Contact us.
+    </p>
+
+    <div class="footer-links">
+
+    <div class="footer-column">
+        <a href="#faq">FAQ</a>
+        <a href="https://ir.netflix.net/" target="_blank">Investor Relations</a>
+        <a href="https://www.netflix.com/privacy" target="_blank">Privacy</a>
+        <a href="https://fast.com/" target="_blank">Speed Test</a>
+    </div>
+
+    <div class="footer-column">
+        <a href="https://help.netflix.com/" target="_blank">Help Centre</a>
+        <a href="https://jobs.netflix.com/" target="_blank">Jobs</a>
+        <a href="https://www.netflix.com/cookie-preferences" target="_blank">Cookie Preferences</a>
+        <a href="https://help.netflix.com/legal/notices" target="_blank">Legal Notices</a>
+    </div>
+
+    <div class="footer-column">
+        <a href="login.html">Account</a>
+        <a href="https://www.netflix.com/" target="_blank">Ways to Watch</a>
+        <a href="https://about.netflix.com/" target="_blank">Corporate Information</a>
+        <a href="https://www.netflix.com/" target="_blank">Only on Netflix</a>
+    </div>
+
+    <div class="footer-column">
+        <a href="https://about.netflix.com/en/newsroom" target="_blank">Media Centre</a>
+        <a href="https://help.netflix.com/legal/termsofuse" target="_blank">Terms of Use</a>
+        <a href="https://help.netflix.com/contactus" target="_blank">Contact Us</a>
+    </div>
+
+</div>
+
+    <select class="footer-language">
+        <option value="en">English</option>
+        <option value="fr">French</option>
+    </select>
+
+    <p class="footer-country">Netflix Nigeria</p>
+</footer>
+
+
+</body>
+<script src="Netflix_landing_page.js"></script>
+</html>
